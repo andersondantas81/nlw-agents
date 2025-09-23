@@ -1,0 +1,17 @@
+npm init -y    
+npm i typescript @types/node -D 
+npx tsc --init
+node -v
+npm i fastify @fastify/cors  fastify-type-provider-zod zod 
+npm i @biomejs/biome -D
+npx ultracite init 
+npm i postgres
+npm i drizzle-orm
+npm i drizzle-kit -D
+npx drizzle-kit generate
+npx drizzle-kit migrate 
+npm i drizzle-seed -D
+npm run db:seed 
+npx drizzle-kit studio 
+ npm run dev 
+ 
