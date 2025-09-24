@@ -2,9 +2,47 @@
 @baseUrl = http://localhost:3333
 
 # Health Check
-Get {{baseUrl}}/health
+# @name healthCheck
+GET {{baseUrl}}/health
 
 ###
 
-
+# Get rooms
+# @name getRooms
 GET {{baseUrl}}/rooms
+
+
+###
+
+# Create room
+# @name createRoom
+POST {{baseUrl}}/rooms
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "New Room",
+    "description": "This is a newly created room."
+}
+
+###
+
+@roomId = {{createRoom.response.body.$.roomId}}
+
+###
+
+# Create question
+# @name createQuestion
+POST {{baseUrl}}/rooms/{{roomId}}/questions
+Content-Type: application/json
+
+{
+    "question": "Qual o maior clube de futebol do nordeste ?"
+}
+
+
+###
+
+# Get room questions
+# @name getRoomQuestions
+GET {{baseUrl}}/rooms/{{roomId}}/questions

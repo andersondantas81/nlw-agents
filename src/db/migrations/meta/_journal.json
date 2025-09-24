@@ -8,6 +8,13 @@
       "when": 1758303411456,
       "tag": "0000_violet_yellowjacket",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1758638004398,
+      "tag": "0001_strange_fat_cobra",
+      "breakpoints": true
     }
   ]
 }
